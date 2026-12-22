@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+}
+body {
+  margin: 0;
+  padding: clamp(20px, 5vw, 64px);
+}
+main {
+  max-width: 45rem;
+  margin-inline: auto;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid GrayText;
+}
+h1, h2 {
+  line-height: 1.25;
+}
+section + section {
+  border-top: 1px solid GrayText;
+  margin-top: 3rem;
+  padding-top: .75rem;
+}
+a {
+  text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+}
