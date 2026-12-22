@@ -14,7 +14,8 @@ body {
 }
 
 main {
-  max-width: 44rem;
+  box-sizing: border-box;
+  max-width: 50rem;
   margin-inline: auto;
   padding: clamp(20px, 5vw, 52px);
   border: 1px solid #dce5f2;
@@ -31,13 +32,13 @@ nav {
   align-items: center;
 }
 
-nav[aria-label="Pages"] {
+.page-nav {
   font-weight: 650;
   padding-bottom: 12px;
   border-bottom: 1px solid #e1e8f2;
 }
 
-nav[aria-label="Languages"] {
+.language-nav {
   margin-top: 14px;
   font-size: .875rem;
 }

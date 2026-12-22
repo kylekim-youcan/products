@@ -6,8 +6,8 @@ Public privacy policies and support pages for apps by Kyle KIM. English is the d
 
 | Product | Material | Public URLs |
 | --- | --- | --- |
-| YouCanKeyboard · 友粲键盘 | Privacy policy | [English](https://kylekim-youcan.github.io/public-materials/youcan-keyboard/privacy/) · [简体中文](https://kylekim-youcan.github.io/public-materials/youcan-keyboard/privacy/zh-hans/) · [日本語](https://kylekim-youcan.github.io/public-materials/youcan-keyboard/privacy/ja/) · [한국어](https://kylekim-youcan.github.io/public-materials/youcan-keyboard/privacy/ko/) |
-| YouCanKeyboard · 友粲键盘 | Support | [English](https://kylekim-youcan.github.io/public-materials/youcan-keyboard/support/) · [简体中文](https://kylekim-youcan.github.io/public-materials/youcan-keyboard/support/zh-hans/) · [日本語](https://kylekim-youcan.github.io/public-materials/youcan-keyboard/support/ja/) · [한국어](https://kylekim-youcan.github.io/public-materials/youcan-keyboard/support/ko/) |
+| YouCanKeyboard · 友粲键盘 | Privacy policy | [English](https://kylekim-youcan.github.io/products/youcan-keyboard/privacy/) · [简体中文](https://kylekim-youcan.github.io/products/youcan-keyboard/privacy/zh-hans/) · [日本語](https://kylekim-youcan.github.io/products/youcan-keyboard/privacy/ja/) · [한국어](https://kylekim-youcan.github.io/products/youcan-keyboard/privacy/ko/) |
+| YouCanKeyboard · 友粲键盘 | Support | [English](https://kylekim-youcan.github.io/products/youcan-keyboard/support/) · [简体中文](https://kylekim-youcan.github.io/products/youcan-keyboard/support/zh-hans/) · [日本語](https://kylekim-youcan.github.io/products/youcan-keyboard/support/ja/) · [한국어](https://kylekim-youcan.github.io/products/youcan-keyboard/support/ko/) |
 
 ## Maintenance
 
